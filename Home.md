@@ -1,1 +1,6 @@
 Welcome to the AnimalRescue wiki!
+
+We will be using this Wiki to provide both any user documentation and information required by those contributing to the development of this product.
+
+User Documentation
+Contributor Documentation
