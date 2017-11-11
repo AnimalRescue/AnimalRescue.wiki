@@ -2,7 +2,7 @@
 
 [Building Cards](https://github.com/AnimalRescue/AnimalRescue/wiki/Building-Cards)
 
-Submitting Bugs
+[Submitting Bugs](https://github.com/AnimalRescue/AnimalRescue/wiki/Submitting-Bugs)
 
 [Bounded Contexts](https://github.com/AnimalRescue/AnimalRescue/wiki/Bounded-Contexts)
 
