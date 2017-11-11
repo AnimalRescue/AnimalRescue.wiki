@@ -6,5 +6,5 @@
 
 [Bounded Contexts](https://github.com/AnimalRescue/AnimalRescue/wiki/Bounded-Contexts)
 
-[Ubiquitous Language Dictionary](https://github.com/AnimalRescue/AnimalRescue/wiki/Ubiquitous-Language-Dictionary)
+[Ubiquitous Language Dictionaries](https://github.com/AnimalRescue/AnimalRescue/wiki/Ubiquitous-Language-Dictionary)
 
