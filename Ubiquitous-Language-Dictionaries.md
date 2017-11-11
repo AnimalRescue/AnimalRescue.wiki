@@ -1,4 +1,7 @@
-# Ubiquitous Language Dictionaries
+### Ubiquitous Language Dictionaries
+
+Each bounded context will have a dictionary that specifically describes terms used both in the discussion of and creating software for in as consistent manner as possible.  Note that the same word may appear in multiple ULD's (Ubiquitous Language Dictionaries).  These terms, though identical, are contextually specific to the domain wherein they exist.  This is normal in the DDD (Domain Driven Design) approach.
+
 ## Bounded Contexts
 
 Address
