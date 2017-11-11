@@ -4,7 +4,7 @@ Building Cards
 
 Submitting Bugs
 
-[Bounded Contexts] (https://github.com/AnimalRescue/AnimalRescue/wiki/Bounded-Contexts)
+[Bounded Contexts](https://github.com/AnimalRescue/AnimalRescue/wiki/Bounded-Contexts)
 
 [Ubiquitous Language Dictionary](https://github.com/AnimalRescue/AnimalRescue/wiki/Ubiquitous-Language-Dictionary)
 
