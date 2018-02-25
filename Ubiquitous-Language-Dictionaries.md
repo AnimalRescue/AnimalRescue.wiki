@@ -10,7 +10,7 @@ Adoption
 
 Animal
 
-Contact
+[Contact](https://github.com/AnimalRescue/AnimalRescue/wiki/Contact)
 
 Disposition
 
