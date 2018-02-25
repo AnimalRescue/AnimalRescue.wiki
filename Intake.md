@@ -1,0 +1,1 @@
+Ubiquitous language terms for the Intake process
