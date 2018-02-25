@@ -10,6 +10,8 @@ Adoption
 
 Animal
 
+Contact
+
 Disposition
 
 Do-Not-Adopt
