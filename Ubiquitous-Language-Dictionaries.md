@@ -16,7 +16,7 @@ Do-Not-Adopt
 
 Doner
 
-Intake
+[Intake](https://github.com/AnimalRescue/AnimalRescue/wiki/Intake)
 
 Kennel Card
 
