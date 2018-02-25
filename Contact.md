@@ -1,0 +1,1 @@
+Contact definition for Ubiquitous Language
