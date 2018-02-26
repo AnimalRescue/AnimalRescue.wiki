@@ -20,7 +20,7 @@ Doner
 
 [Intake](https://github.com/AnimalRescue/AnimalRescue/wiki/Intake)
 
-Kennel Card
+[Kennel Card](https://github.com/AnimalRescue/AnimalRescue/wiki/Kennel-Card)
 
 Organization
 
