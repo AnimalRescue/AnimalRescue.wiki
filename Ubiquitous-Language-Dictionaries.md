@@ -32,8 +32,6 @@ Dog Color
 
 Donations
 
-Email Address
-
 Enclosure
 
 Foster
@@ -61,11 +59,6 @@ Military Time
 Note
 
 [Party](https://github.com/AnimalRescue/AnimalRescue/wiki/Party)
-
-Person
-
-Organization
-Phone Number
 
 Room
 
