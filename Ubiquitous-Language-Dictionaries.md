@@ -4,7 +4,7 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 ## Bounded Contexts
 
-[Adoption](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
+[Adoptions](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
 Adoption Status
 
