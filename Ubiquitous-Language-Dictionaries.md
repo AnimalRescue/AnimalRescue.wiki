@@ -20,8 +20,6 @@ Cat Color
 
 [Disposition](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
 
-Do-Not-Adopt List
-
 Dog
 
 Dog Breed
@@ -40,7 +38,7 @@ Id
 
 [Intake](https://github.com/AnimalRescue/AnimalRescue/wiki/Intake)
 
-InventoryItem
+Inventory
 
 Kennel
 
