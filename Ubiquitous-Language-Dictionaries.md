@@ -6,7 +6,7 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 Address
 
-Adoption
+[Adoption](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
 Animal
 
