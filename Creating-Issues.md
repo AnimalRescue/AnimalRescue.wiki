@@ -1,4 +1,4 @@
-## Building Cards
+## Creating Issues (or Cards)
 
 Our approach to creating this package is to operate completely within the GitHub sphere -- using those tools provided for creating issues, managing sprints, recording and developing against business requires, etc.  All cards are created and managed within the GitHub Issues collection.  With that in mind, we are currently following the following conventions:
 
