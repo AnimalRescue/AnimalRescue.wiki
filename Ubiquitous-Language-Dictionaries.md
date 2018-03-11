@@ -71,7 +71,7 @@ Phone Number
 
 Room
 
-Schedule
+Schedules
 
 Species
 
