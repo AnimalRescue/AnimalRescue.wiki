@@ -12,10 +12,6 @@ Adoption Status
 
 Animal
 
-Availability Block
-
-Availability Schedule
-
 Building
 
 Cat
@@ -77,6 +73,8 @@ Person
 Phone Number
 
 Room
+
+Schedule
 
 Species
 
