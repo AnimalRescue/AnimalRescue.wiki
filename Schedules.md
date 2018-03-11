@@ -4,3 +4,9 @@ Calendar support for scheduling volunteers, events, and other significant occurr
 Availability Block
 
 Availability Schedule
+
+Volunteer
+
+Event
+
+Fundraiser
