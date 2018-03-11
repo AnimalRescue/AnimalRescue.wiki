@@ -8,6 +8,6 @@ Address
 
 Person
 
-Phone Number
+[Phone Number](https://github.com/AnimalRescue/AnimalRescue/wiki/Phone-number)
 
 Organization
