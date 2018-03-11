@@ -8,7 +8,7 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 Building
 
-[Dispositions](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
+[Dispositions](https://github.com/AnimalRescue/AnimalRescue/wiki/Dispositions)
 
 [Donations](https://github.com/AnimalRescue/AnimalRescue/wiki/Donations)
 
