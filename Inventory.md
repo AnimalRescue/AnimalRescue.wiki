@@ -1,0 +1,5 @@
+Inventory Item
+
+Manufacturer
+
+Supplier
