@@ -1,0 +1,1 @@
+Adoptions are the transfer of ownership of a Cat or Dog to an individual Contact.
