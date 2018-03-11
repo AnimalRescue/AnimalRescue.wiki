@@ -4,4 +4,8 @@ Address
 
 Email Address
 
+Person
+
 Phone Number
+
+Organization
