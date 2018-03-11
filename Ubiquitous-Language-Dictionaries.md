@@ -8,7 +8,21 @@ Address
 
 [Adoption](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
+Adoption Status
+
 Animal
+
+Availability Block
+
+Availability Schedule
+
+Building
+
+Cat
+
+Cat Breed
+
+Cat Color
 
 [Contact](https://github.com/AnimalRescue/AnimalRescue/wiki/Contact)
 
@@ -16,15 +30,57 @@ Animal
 
 Do-Not-Adopt
 
+Dog
+
+Dog Breed
+
+Dog Color
+
+Donation
+
 Doner
+
+Email Address
+
+Enclosure
+
+Foster
+
+Gender
+
+Id
 
 [Intake](https://github.com/AnimalRescue/AnimalRescue/wiki/Intake)
 
+InventoryItem
+
+Kennel
+
 [Kennel Card](https://github.com/AnimalRescue/AnimalRescue/wiki/Kennel-Card)
+
+Location
+
+Medical Event
+
+Medical History
+
+Military Time
+
+Note
 
 Organization
 
 Person
+
+Phone Number
+
+Room
+
+Species
+
+Time Interval
+
+Veternarian
 
 Volunteer
 
