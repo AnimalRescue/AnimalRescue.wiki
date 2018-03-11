@@ -4,7 +4,7 @@ Address
 
 [Contact](https://github.com/AnimalRescue/AnimalRescue/wiki/Contact)
 
-Email Address
+[Email Address](https://github.com/AnimalRescue/AnimalRescue/wiki/Email-Address)
 
 Person
 
