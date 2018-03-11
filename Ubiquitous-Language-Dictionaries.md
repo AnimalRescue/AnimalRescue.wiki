@@ -32,9 +32,7 @@ Dog Breed
 
 Dog Color
 
-Donation
-
-Doner
+Donations
 
 Email Address
 
@@ -64,12 +62,11 @@ Military Time
 
 Note
 
-Organization
-
-Party
+[Party](https://github.com/AnimalRescue/AnimalRescue/wiki/Party)
 
 Person
 
+Organization
 Phone Number
 
 Room
@@ -80,7 +77,7 @@ Species
 
 Time Interval
 
-Veternarian
+Veterenarian
 
 Volunteer
 
