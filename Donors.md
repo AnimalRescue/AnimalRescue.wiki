@@ -1,0 +1,1 @@
+A Donor provides money or merchandise to the Rescue
