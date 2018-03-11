@@ -1,4 +1,4 @@
-Person and Organization terms and definitions.
+A Party is either an Organization or Person of interest, for any purpose, to the Rescue.
 
 Address
 
