@@ -1,0 +1,1 @@
+A Volunteer is an individual who provides services to the Rescue at no charge.
