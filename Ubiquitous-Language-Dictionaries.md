@@ -26,7 +26,7 @@ Dog Breed
 
 Dog Color
 
-Donations
+
 
 Enclosure
 
