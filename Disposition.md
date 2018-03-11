@@ -1,0 +1,1 @@
+Disposition refers to transferring ownership of a Cat or Dog to another organization or having the Cat or Dog euthanized for cause.
