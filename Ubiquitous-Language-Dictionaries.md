@@ -6,31 +6,15 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 [Adoptions](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
-Animal
-
 Building
 
-Cat
-
-Cat Breed
-
-Cat Color
-
 [Disposition](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
-
-Dog
-
-Dog Breed
-
-Dog Color
 
 [Donations](https://github.com/AnimalRescue/AnimalRescue/wiki/Donations)
 
 Enclosure
 
 Foster
-
-Gender
 
 Id
 
@@ -54,11 +38,11 @@ Note
 
 [Party](https://github.com/AnimalRescue/AnimalRescue/wiki/Party)
 
+[Pets](https://github.com/AnimalRescue/AnimalRescue/wiki/Pets)
+
 Room
 
 [Schedules](https://github.com/AnimalRescue/AnimalRescue/wiki/Schedules)
-
-Species
 
 Time Interval
 
