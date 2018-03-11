@@ -12,7 +12,7 @@ Animal
 
 [Contact](https://github.com/AnimalRescue/AnimalRescue/wiki/Contact)
 
-Disposition
+[Disposition](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
 
 Do-Not-Adopt
 
