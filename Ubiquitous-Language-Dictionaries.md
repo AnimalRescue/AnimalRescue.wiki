@@ -28,7 +28,7 @@ Cat Color
 
 [Disposition](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
 
-Do-Not-Adopt
+Do-Not-Adopt List
 
 Dog
 
