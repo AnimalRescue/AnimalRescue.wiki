@@ -16,8 +16,6 @@ Cat Breed
 
 Cat Color
 
-[Contact](https://github.com/AnimalRescue/AnimalRescue/wiki/Contact)
-
 [Disposition](https://github.com/AnimalRescue/AnimalRescue/wiki/Disposition)
 
 Dog
