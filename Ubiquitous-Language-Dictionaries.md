@@ -6,8 +6,6 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 [Adoptions](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
-Adoption Status
-
 Animal
 
 Building
