@@ -4,8 +4,6 @@ Each bounded context will have a dictionary that specifically describes terms us
 
 ## Bounded Contexts
 
-Address
-
 [Adoption](https://github.com/AnimalRescue/AnimalRescue/wiki/Adoption)
 
 Adoption Status
@@ -71,7 +69,7 @@ Phone Number
 
 Room
 
-Schedules
+[Schedules](https://github.com/AnimalRescue/AnimalRescue/wiki/Schedules)
 
 Species
 
